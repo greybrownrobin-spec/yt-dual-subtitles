@@ -1,6 +1,6 @@
-# Dual Subtitles Plus - YouTube & Netflix
+# Dual Subtitles Plus - Subtitle Translator for YouTube & Netflix
 
-> Dual subtitles for YouTube and Netflix. Translation on top, original below. Customize colors, position, and remember your languages.
+> No subtitles in your language? Translate the ones available and see both together on YouTube and Netflix. No extra account needed.
 
 Published by Greybrown. Runs on YouTube; on Netflix only after the user turns it on from the popup (“Turn on for Netflix”).
 No account, no API key, no server; settings stay in the browser.
